@@ -1,33 +1,40 @@
 ## About me
 
-Mathematician and Python developer working on stochastic modeling, simulation, and
-statistical inference for systems under deep uncertainty. My PhD research builds
-probabilistic frameworks for natural hazard prediction — wildfire ignition and
-propagation modeling — and I've contributed to research projects on hazard
-management, biodiversity and microclimate modeling, seismic risk estimation, and
-water infrastructure analysis for the Ionian Islands.
+Data scientist and mathematician working with Python, SQL and Excel. I work as a
+Yield & Revenue Analyst, modeling pricing scenarios, budgets and forecasts for
+5-star hotels.
 
-I write Python for both research and production: Bayesian models in Stan and PyMC,
-simulation and time-series pipelines built on NumPy, SciPy and pandas, packaged as
-tested, documented software rather than one-off scripts. Alongside the research I
-work as a quantitative analyst, building demand forecasting and optimization models
-on noisy operational data.
+My PhD research is on stochastic modeling and machine learning for natural hazard
+prediction, including wildfire spread. At Ionian University I also worked on research
+projects in hazard management, biodiversity, seismic risk and water infrastructure.
 
-Open to remote roles in Python engineering, scientific computing, and probabilistic
-modeling — particularly in climate, hazard, and risk.
+Open to remote roles in data science, Python engineering and probabilistic modeling,
+particularly in climate, hazard and risk.
 
 ## Selected work
 
-- **[Stochastic Processes](https://github.com/NikosAvg/StochasticProcesses)** — Python library for stochastic processes generation and simulation, developed for university teaching.
-- **[Quantitative Equity Portfolio Optimization Framework](https://github.com/NikosAvg/Quantitative-Equity-Portfolio-Optimization-Framework)** — factor-based portfolio construction and backtesting with constrained mean-variance 
-- **Research projects** — LAERTIS (natural hazard management), TELEMAXOS (ML for seismic risk), BEST (biodiversity and microclimate modeling), SAVE WATER (smart water infrastructure).
+**Desktop apps** (Rust and Tauri, built with AI help)
+
+- **[City Grid](https://github.com/NikosAvg/CityGrid)**: live map of Greece with earthquakes, flights, ships, fires, weather and grid load.
+- **[Netwatch](https://github.com/NikosAvg/netwatch)**: shows where the apps on your computer are connecting.
+- **[Synaxarion](https://github.com/NikosAvg/synaxarion)**: Orthodox church calendar with a map of churches and monasteries.
+
+**Data and modeling** (Python)
+
+- **[Bayesian churn modeling](https://github.com/NikosAvg/bayesian-churn-model)** and **[marketing campaign modeling](https://github.com/NikosAvg/bayesian-marketing-model)**.
+- **[Stochastic Processes](https://github.com/NikosAvg/StochasticProcesses)**: simulation of Brownian motion, Ornstein-Uhlenbeck and Lévy processes, developed for university teaching.
+- **[Momentum and low-volatility portfolio strategy](https://github.com/NikosAvg/Quantitative-Equity-Portfolio-Optimization-Framework)**: factor-based portfolio construction and backtesting with mean-variance optimization.
+- **Research projects**: LAERTIS (natural hazard management), TELEMAXOS (ML for seismic risk), BEST (biodiversity and microclimate modeling), SAVE WATER (smart water infrastructure).
 
 ## Tools
 
-**Languages** Python · SQL · Bash · LaTeX
-**Modeling** PyMC · Stan · NumPy · SciPy · pandas · scikit-learn
-**Visualization** Matplotlib · Plotly
-**Engineering** Git · pytest · Flask · GitHub Actions
+**Languages:** Python · SQL · Bash · LaTeX (basics of Rust and Go)
+
+**Modeling:** PyMC · Stan · NumPy · SciPy · pandas · scikit-learn
+
+**Analysis and visualization:** Excel · Power BI · matplotlib
+
+**Engineering:** Git · Flask · Django · GitHub Actions
 
 ## Elsewhere
 
